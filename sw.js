@@ -1,5 +1,5 @@
-const CACHE = 'dutch-blitz-v1';
-const PRECACHE = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'dutch-blitz-v2';
+const PRECACHE = ['./index.html', './manifest.json', './ios-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
