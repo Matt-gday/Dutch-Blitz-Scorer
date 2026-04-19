@@ -1,0 +1,26 @@
+{
+  "name": "Dutch Blitz Scorer",
+  "short_name": "Dutch Blitz",
+  "description": "Score Dutch Blitz rounds, track stats, and review game history.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#2a1a0e",
+  "theme_color": "#1e6e36",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
